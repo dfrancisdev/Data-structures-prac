@@ -1,0 +1,22 @@
+# include<stdio.h>
+# include <stdbool.h>
+# define SIZE 5
+
+int stack[SIZE];
+int top = -1;
+
+bool isFull(){
+        return (top == -1);
+    }
+int main(){
+
+    printf("initially empty %s \n", isFull()? "Y":"N" );
+    stack[++top]=10;
+    stack[++top]=20;
+    stack[++top]=30;
+    stack[++top]=40;
+    stack[++top]=50;
+    printf("Is stack empty now %s ", isFull()? "Y":"N");
+    
+    
+    return 0;}
