@@ -1,0 +1,40 @@
+// Deletion
+// Pseudocode:
+//IF n <= 0 OR pos < 0 OR pos >= n THEN
+//    PRINT "Invalid deletion"
+//ELSE
+//    SET j = pos
+//    WHILE j < n - 1 DO
+//        LA[j] = LA[j + 1]
+//        j = j + 1
+//    END WHILE
+//    n = n - 1
+//END IF
+
+//Algorithm:
+//Start.
+//Verify the array is non-empty and pos is within valid bounds (0 <=   pos < n).
+//Starting at j = pos, shift each subsequent element left (LA[j] =     LA[j + 1]) up to n - 2.
+//Decrement n by 1.
+// Stop.
+
+#include <stdio.h>
+#define MAX 10
+
+int main() {
+    int LA[MAX] = {10, 20, 30, 40, 50};
+    int n = 5;
+    int pos = 2;
+
+    if (n > 0 && pos >= 0 && pos < n) {
+        for (int j = pos; j < n - 1; j++) {
+            LA[j] = LA[j + 1];
+        }
+        n--;
+    }
+
+    for (int i = 0; i < n; i++) {
+        printf("%d ", LA[i]);
+    }
+    return 0;
+}
