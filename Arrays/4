@@ -1,0 +1,23 @@
+//insertion
+
+# include <stdio.h>
+# define MAX 10
+
+int main(){
+    int n = 5, j, i;
+    int item = 5;
+    int pos = 0;
+    int array[MAX] = {10,20,30,40,50};
+
+    if (n < MAX){
+        for (j = n - 1; j >= pos; j --){
+            array [j + 1] = array[j];}
+        array[pos]=item;
+        n++;}
+    for (i = 0; i < n; i ++)
+        printf("%d ", array[i]);
+        
+    
+    return 0;
+}
+
