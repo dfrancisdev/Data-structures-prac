@@ -1,0 +1,26 @@
+//Algorithm:
+//Start.
+//Check if top equals -1.
+//Return TRUE if top == -1; otherwise return FALSE.
+//Stop.
+
+#include <stdio.h>
+#include <stdbool.h>
+#define SIZE 5
+
+int stack[SIZE];
+int top = -1;
+
+bool isEmpty() {
+    return (top == -1);
+}
+int main() {
+    printf("Initially empty? %s\n", isEmpty() ? "yes" : "No");
+    stack[++top] = 10;
+    stack[++top] = 20;
+    stack[++top] = 30;
+    printf("After pushing 10, 20, 30, empty? %s\n", isEmpty() ? "Yes" : "No");
+
+
+    return 0;
+}
