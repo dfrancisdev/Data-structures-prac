@@ -1,0 +1,25 @@
+# include <stdio.h>
+# define SIZE 5
+
+int top = 2;
+int stack[SIZE]= {10,20,30};
+
+void push (int input){
+    if (top == SIZE - 1){
+        printf("stack overflow \n ");}
+    else {
+        top++;
+        stack[top]=input;}
+}
+int main(){
+    push(40);
+    push(50);
+    push(60);
+    
+   
+    printf("Highest value %d, Index %d" ,stack[top] ,top);
+    return 0;
+}    
+    
+    
+
