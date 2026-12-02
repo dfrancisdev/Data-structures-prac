@@ -1,0 +1,26 @@
+// insertion
+#include <stdio.h>
+#define MAX 10
+
+int main() {
+    int LA[MAX] = {10, 20, 30, 40, 50};
+    int n = 5;
+    int pos = 2;
+    int item = 25;
+
+    if (n < MAX) {
+        for (int j = n - 1; j >= pos; j--) {
+            LA[j + 1] = LA[j];
+        }
+        LA[pos] = item;
+        n++;
+        
+    }
+
+    for (int i = 0; i < n; i++) {
+        printf("%d ", LA[i]);
+        
+    }
+    
+    return 0;
+}
