@@ -1,0 +1,34 @@
+// push
+//Algorithm:
+//Start.
+//check if the stack is full (top == SIZE - 1). If full, report "Stack Overflow" and stop.
+//Increment top by 1 (top = top + 1).
+//Assign stack[top] = key.
+//Stop.
+
+#include <stdio.h>
+#define SIZE 5
+
+int stack[SIZE];
+int top = -1;
+
+void push(int key) {
+    if (top ==  SIZE- 1) {
+        printf("Stack Overflow\n");
+    } else {
+        top++;
+        stack[top] = key;
+    }
+}
+
+int main() {
+    push(10);
+    push(20);
+    push(30);
+    push(40);
+    push(50);
+    
+    
+    printf("Pushed up to top index %d (value %d)\n", top, stack[top]);
+    return 0;
+}
