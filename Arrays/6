@@ -1,0 +1,16 @@
+# include<stdio.h>
+# define MAX 10
+
+int main(){
+    int j,i,pos=1,n=5;
+    int deleter[MAX]= {10,20,30,40,50};
+
+    if (n>0 && pos>=0 && pos<n ){
+        for (j = pos; j <= n-1; j++){
+            deleter[j]= deleter[j+1];}
+        n--;
+    }
+    for (i = 0; i < n; i++)
+        printf ("%d ", deleter[i]);
+    return 0;
+}
