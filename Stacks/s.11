@@ -1,0 +1,59 @@
+# include <stdio.h>
+# define SIZE 5
+
+int i;
+int top = 2;
+int stack[SIZE]={10,20,30};
+
+int peek(){
+    if (top = -1){
+        printf("peekless");
+        return -1;
+    }
+    return stack[top];
+}
+
+void display(){
+    if (top == -1){
+        printf("displayless");
+        
+       
+    }
+  for (i = top; i >= 0; i--){
+       printf ("current values = %d \n", stack[i]);
+  }
+}
+
+void push(int input){
+    if(top == SIZE - 1){
+        printf("pushless");
+    }
+    stack[++top]=input;
+    
+    
+}
+
+int pop(){
+    if (top == -1){
+        printf("poppless");
+        return -1;
+    }
+    int temp = stack[top--];
+    
+}
+
+
+int main(){
+    display();
+    printf( "a peek at current top value %d \n" ,stack[top]);
+    push(40);
+    display();
+    printf( "a peek at new top value %d \n " ,stack[top]);
+    pop();
+    pop();
+    display();
+    printf( "a peek at new top value %d " ,stack[top]);
+    
+    return 0;
+    
+}
