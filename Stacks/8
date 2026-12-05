@@ -1,0 +1,31 @@
+# include<stdio.h>
+# define SIZE 5
+
+int top = 2;
+int stack[SIZE]= {10,20,30};
+
+int pop(){
+    if(top == -1){
+        printf("unpoppable");
+    }
+    int temp = stack[top--];
+    return -1;
+    
+}
+ int peek(){
+      if(top == -1){
+          printf("peekless");}
+     
+     return stack[top];
+ }
+
+int main(){
+    pop();
+    printf("popped %d \n", stack[top]);
+     pop();
+    printf("popped %d \n", stack[top]);
+     pop();
+    printf("popped %d \n", stack[top]);
+    return 0;
+}
+
