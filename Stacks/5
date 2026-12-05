@@ -1,0 +1,39 @@
+# include <stdio.h>
+# define SIZE 5
+
+int stack[SIZE];
+int top = -1;
+
+void push(int input){
+    if (top ==  SIZE -1){
+        printf("stack overflow");}
+
+    ++top;
+    stack[top] = input;
+}
+
+int peek (){
+    if (top == -1){
+    printf("empty");}
+return stack[top];
+}
+
+int main(){
+
+    push(5);
+    printf("pushed %d  peeked %d \n" ,  stack[top], top);
+    push(15);
+    printf("pushed %d  peeked %d \n" ,  stack[top], top);
+    push(25);
+    printf("pushed %d  peeked %d \n" ,  stack[top], top);
+    push(35);
+    printf("pushed %d  peeked %d \n" ,  stack[top], top);
+    push(45);
+    printf("pushed %d  peeked %d \n" ,  stack[top], top);
+
+    
+    return 0;
+    
+}
+
+        
