@@ -1,0 +1,34 @@
+#include <stdio.h>
+#define SIZE 5
+
+int stack[SIZE] = {10, 20, 30};
+int top = 2;
+
+int pop() {
+    if (top == -1) {
+        printf("Stack Underflow! Nothing to pop\n");
+        return -1;
+    }
+    int temp = stack[top--];
+    return temp;
+}
+
+int peek() {
+    if (top == -1) {
+        printf("Stack is empty\n");
+        return -1;
+    }
+    return stack[top];
+}
+
+int main() {
+    printf("Before pop, peek = %d (top = %d)\n", peek(), top);
+
+    int removed = pop();
+    printf("Popped %d -> Now peek = %d (top = %d)\n", removed, peek(), top);
+
+    removed = pop();
+    printf("Popped %d -> Now peek = %d (top = %d)\n", removed, peek(), top);
+
+    return 0;
+}
